@@ -16,14 +16,13 @@
   <remote name="imx-support" fetch="https://github.com/nxp-imx-support"/>
 
   <remote name="boundary" fetch="https://github.com/boundarydevices"/>
-  <remote name="ezurio" fetch="https://github.com/ezurio"/>
+  <remote name="elexot" fetch="https://github.com/simong01"/>
 
   <project name="poky" remote="yp" path="sources/poky" revision="200d12b6a58ad961d60a7774ca0f7a9d29498724" upstream="scarthgap"/>
   <project name="meta-openembedded" remote="oe" path="sources/meta-openembedded" revision="72018ca1b1a471226917e8246e8bbf9a374ccf97" upstream="scarthgap"/>
   <project name="meta-clang" remote="kraj" path="sources/meta-clang" revision="2b7433611d80f6d0ee1b04156fa91fc73d3c2665" upstream="scarthgap"/>
 
-  <project name="meta-summit-radio" path="sources/meta-summit-radio" remote="ezurio" revision="lrd-13.24.0.x"/>
-  <project name="meta-boundary" path="sources/meta-boundary" remote="boundary">
+  <project name="meta-elexot" path="sources/meta-elexot" remote="elexot">
     <linkfile dest="imx-setup-release.sh" src="tools/imx-setup-release.sh"/>
     <linkfile dest="setup-environment-b2qt" src="tools/setup-environment-b2qt"/>
   </project>
